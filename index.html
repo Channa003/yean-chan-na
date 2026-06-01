@@ -1,0 +1,201 @@
+<html lang="en">
+
+<head>
+
+    <title>yean channa</title>
+
+    <style>
+
+        table{
+
+            width: 900px;
+
+            border-collapse: collapse;
+
+            margin: 200px auto;
+
+            font-size: 20px;
+
+        }
+
+        th, td{
+
+            border: 2px solid gray;
+
+            padding: 10px;
+
+            font-size: 32px;
+
+        }
+
+        th{
+
+            background-color: #d3cfe7;
+
+            text-align: center;
+
+        }
+
+        input[type="text"]{
+
+            width: 98%;
+
+            height: 45px;
+
+            font-size: 30px;
+
+        }
+
+        input[type=radio],
+
+        input[type=checkbox]{
+
+            width: 25px;
+
+            height: 25px;
+
+        }
+
+        select{
+
+            width: 200px;
+
+            height: 50px;
+
+        }
+
+        textarea{
+
+            width: 99%;
+
+            height: 220px;
+
+            resize: none;
+
+            font-size: 24px;
+
+        }
+
+        button{
+
+            width: 380px;
+
+            height: 60px;
+
+            font-size: 28px;
+
+            font-family: "Times New Roman", serif;
+
+        }
+
+        .center{
+
+            text-align: center;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <form>
+
+        <table>
+
+            <tr>
+
+                <th>Name</th>
+
+                <th>Value</th>
+
+            </tr>
+
+            <tr>
+
+                <td>Name</td>
+
+                <td><input type="text"></td>
+
+            </tr>
+
+            <tr>
+
+                <td>Sex</td>
+
+                <td>
+
+                    <input type="radio" name="sex"> Male <br>
+
+                    <input type="radio" name="sex"> Female
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>Eye color</td>
+
+                <td>
+
+                    <select>
+
+                        <option>Green</option>
+
+                        <option>Blue</option>
+
+                        <option>Brown</option>
+
+                        <option>Black</option>
+
+                    </select>
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>Check all that apply</td>
+
+                <td>
+
+                    <input type="checkbox"> Over 6 feet tall <br>
+
+                    <input type="checkbox"> Over 200 pounds
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td colspan="2">
+
+                    Describe your athletic ability:<br><br>
+
+                    <textarea></textarea>
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td colspan="2" class="center">
+
+                    <input type="submit" value="Enter my Information">
+
+                </td>
+
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+
+</html>
